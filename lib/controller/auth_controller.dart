@@ -4,9 +4,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class AuthController {
   // URL API Backend PHP
-  // Untuk Web/Chrome: http://localhost/api_toko_hmif
-  // Untuk Android Emulator: http://10.0.2.2/api_toko_hmif
-  // Untuk Device Fisik: http://[IP_KOMPUTER]/api_toko_hmif
   static const String baseUrl = 'http://localhost/api_toko_hmif';
 
   // Login - Menggunakan API Backend
